@@ -20,7 +20,7 @@ navBtn.addEventListener('click', async function() {
 });
 
 homeBtn.addEventListener('click', async function(){
-    window.location.href = '/FrontPage/index.html';
+    window.location.href = '/Games/Scrambler/FrontPage/index.html';
 
 });
 

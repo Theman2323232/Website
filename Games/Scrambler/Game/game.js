@@ -19,7 +19,7 @@ let elapsedTime = 0;
 
 async function fetchData() {
     console.log("Attemping Data Fetch")
-    const response = await fetch('/Storage/words.json');
+    const response = await fetch('/Games/Scrambler/Storage/words.json');
     data = await response.json(); 
     console.log("Fetched Data")
 

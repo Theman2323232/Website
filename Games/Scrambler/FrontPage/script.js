@@ -5,7 +5,7 @@ settingsPage = document.getElementById('settingsPage')
 
 
 button.addEventListener('click' , async function() {
-    window.location.href = '/Game/game.html';
+    window.location.href = '/Games/Scrambler/Game/game.html';
 });
 
 
