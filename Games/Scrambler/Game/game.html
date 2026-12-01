@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Scrambler</title>
+        <link rel="stylesheet" href="/Style/style.css">
+        <script src="/Game/game.js" defer></script>
+        <script src="/Style/controls.js" defer></script>
+
+    </head>
+    <body>
+        <nav>
+            <button type="button" id="navBtn"><h1>☰</h1></button>
+            <div class = 'navBackground hidden' id ="navBackground">
+                <h1>Settings</h1>
+                <div>
+                    <button type="button" id="homeBtn"><h1>Home</h1></button>
+                </div>
+            </div>
+        </nav>
+        <userSection class="user-section" id = "user-section">
+                <h3><span id="score"></span>/5</h3>
+                <h2>Your Scrambled Word:<br><span id="scrambled-word"></span></h2>
+                <form onsubmit=" event.preventDefault(); submit_Handle();">
+                    <input type ="text" id="word-input" placeholder="Enter your guess">
+                    <br>
+                    <button type="submit" id="submit_btn">Submit</button>
+                    <button type="button" id="rescramble_btn">Rescramble</button>
+                    <button type="button" id="hint_btn">Hint</button>
+                </form>
+            </userSection>
+
+             <timer>
+                <h2 id="displayTime" class="basic_style"></h2>
+            </timer>
+
+        
+        <div id = "scoreCard" class = "hidden">
+            <h1>Game Complete!</h1>
+            <h2>Total time taken: <span id = 'finalTime'></span></h2>
+        </div>
+    </body>
+</html>
